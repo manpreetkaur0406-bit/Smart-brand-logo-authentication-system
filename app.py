@@ -22,7 +22,7 @@ from sklearn.metrics import roc_curve, auc
 # SETTINGS
 # ======================================
 IMG_SIZE = 128
-dataset_path = r"C:/Users/1313/Downloads/Smart_ brand_ logo authentication system/dataset"
+dataset_path = r"/content/dataset.zip"
 engine = pyttsx3.init()
 engine.setProperty('rate', 160)
 engine.setProperty('volume', 1.0)
